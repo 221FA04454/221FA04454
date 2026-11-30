@@ -25,9 +25,7 @@
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=221FA04454&label=PROFILE+VIEWS&color=0891B2&style=flat-square"/>
 </p>
-
----
-
+--------
 ## 👨‍💻 About Me
 
 I'm **Sumanth Mulla**, an AI Engineer passionate about developing intelligent applications using Generative AI, Large Language Models, Retrieval-Augmented Generation (RAG), and Agentic AI.
