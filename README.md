@@ -63,7 +63,6 @@ I enjoy building applications that combine intelligent models, retrieval systems
 - Context optimization
 - Evidence-grounded answer generation
 - Retrieval evaluation
-
 ### 🤖 Agentic AI & LLM Engineering
 
 - LLM-powered applications
