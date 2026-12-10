@@ -98,13 +98,7 @@ I enjoy building applications that combine intelligent models, retrieval systems
 - Developing backend services and API integrations.
 - Building knowledge of production-oriented AI systems.
 
-### Startup Experience — Neuraltrix
 
-**Duration:** Approximately 6 months
-
-- Practical exposure to startup product development.
-- Experience working on real-world software projects.
-- Understanding application development from different engineering perspectives.
 
 ---
 
